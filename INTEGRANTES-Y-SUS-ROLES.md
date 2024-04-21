@@ -1,4 +1,4 @@
-## Bienvenidos a l  DressCodeGroup wiki!
+## Bienvenidos a la  DressCodeGroup wiki!
 
 Nombre y apellido de los integrantes y los roles:
 
