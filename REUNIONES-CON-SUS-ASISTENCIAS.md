@@ -1,0 +1,1 @@
+Aquí se compartirán las reuniones, quienes asistieron, que hicimos y si avisaron, si faltaban
