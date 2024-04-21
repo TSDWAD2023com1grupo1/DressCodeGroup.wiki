@@ -2,13 +2,12 @@
 
 Nombre y apellido de los integrantes y los roles:
 
-
-Santiago Nicolas Bertorello - SCRUM MASTER
-Noah Nicanor Peralta Cassutti - Team Developer
-Elizabeth Chialva - Team Developer
-Maria Belen Colado - Team Developer
-María Elena Haydee Ponce - Team Developer
-Cristina Coradini - Team Developer
-María Victoria Cuevas Barea - Team Developer
-Mateo Otero - Team Developer
-Javier Carranza - Team Developer
+1. Santiago Nicolas Bertorello - SCRUM MASTER
+2. Noah Nicanor Peralta Cassutti - Team Developer
+3. Elizabeth Chialva - Team Developer
+4. Maria Belen Colado - Team Developer
+5. María Elena Haydee Ponce - Team Developer
+6. Cristina Coradini - Team Developer
+7. María Victoria Cuevas Barea - Team Developer
+8. Mateo Otero - Team Developer
+9. Javier Carranza - Team Developer
