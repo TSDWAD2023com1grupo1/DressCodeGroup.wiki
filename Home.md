@@ -1,1 +1,1 @@
-Welcome to the DressCodeGroup wiki!
+Bienvenido a la DressCodeGroup wiki!
