@@ -14,6 +14,6 @@ María Victoria Cuevas Barea avisó que no podía asistir por motivos laborales,
 Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti
 Maria Belen Colado, Javier Carranza.
 
-María Elena Haydee Ponce aviso que no podia asistir por motivos laborales, Maria Victoria Cuevas Barea, Mateo otero, Elizabeth Chialva y Cristina Coradini NO AVISARON Y NO ASISTIERON.
+María Elena Haydee Ponce aviso que no podia asistir por motivos laborales, Maria Victoria Cuevas Barea, Mateo otero y Cristina Coradini NO AVISARON Y NO ASISTIERON.
 
 
