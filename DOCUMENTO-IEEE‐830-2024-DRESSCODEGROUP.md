@@ -1,1 +1,1 @@
-[IEEE-830 2024 DRESSCODEGROUP.docx](https://github.com/TSDWAD2023com1grupo1/DressCodeGroup/files/15135665/IEEE-830.2024.DRESSCODEGROUP.docx)
+[DOCUMENTO IEEE-830](https://docs.google.com/document/d/1NVD2JxOyC6YmRedy4PrOCxxuVmYLNhd4/edit)
