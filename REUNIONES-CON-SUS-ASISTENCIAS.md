@@ -57,4 +57,5 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 ***
 _Aclaración importante:_
-Asistencia integrante:Maria Victoria Cuevas Barea justificó desde un principio que a las reuniones del Sprint 0, por inconvenientes laborales y de viaje no podía participar.
+* Asistencia integrante: Maria Victoria Cuevas Barea.
+   *  Justificó desde un principio, que a las reuniones del Sprint 0, por inconvenientes laborales y de viaje no podía participar.
