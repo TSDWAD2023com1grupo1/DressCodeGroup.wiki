@@ -33,6 +33,12 @@ Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
 
 ***
 
+* 26/04/2024: Carga de Historias de Usuarios faltantes y revisión de las issues anteriores. Concretamos proxima reunion para mañana.
+Estuvieron presentes: Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, , Cristina Coradini y Javier Carranza.
+María Elena Haydee Ponce AVISO Y JUSTIFICO SU FALTA.
+Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
+
+
 
 
 
