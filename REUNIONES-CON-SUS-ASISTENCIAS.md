@@ -26,7 +26,9 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 
 *  25/04/2024: Organizamos las Historias de Usuarios y sus tareas. Asignamos historias y tareas a cada integrante del grupo.
-> Estuvieron presentes: 
+> Estuvieron presentes: Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, María Elena Haydee Ponce, Cristina Coradini y Javier Carranza.
+
+Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON
 
 
 ***
