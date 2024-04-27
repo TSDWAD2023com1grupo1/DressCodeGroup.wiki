@@ -56,3 +56,5 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 >Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
 
 ***
+_Aclaración importante:_
+Asistencia integrante:Maria Victoria Cuevas Barea justificó desde un principio que a las reuniones del Sprint 0, por inconvenientes laborales y de viaje no podía participar.
