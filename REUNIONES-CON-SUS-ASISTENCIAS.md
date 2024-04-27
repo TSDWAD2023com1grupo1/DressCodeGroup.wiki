@@ -20,7 +20,9 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 > Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti
 > Maria Belen Colado, Javier Carranza y Elizabeth Chialva
 
-> María Elena Haydee Ponce aviso que no podia asistir por motivos laborales, Maria Victoria Cuevas Barea, Mateo otero y Cristina Coradini NO AVISARON Y NO ASISTIERON.
+> María Elena Haydee Ponce aviso que no podia asistir por motivos laborales.
+
+> Maria Victoria Cuevas Barea, Mateo otero y Cristina Coradini NO AVISARON Y NO ASISTIERON.
 
 ***
 
@@ -28,15 +30,21 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 *  25/04/2024: Organizamos las Historias de Usuarios y sus tareas. Asignamos historias y tareas a cada integrante del grupo.
 > Estuvieron presentes: Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, María Elena Haydee Ponce, Cristina Coradini y Javier Carranza.
 
-Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
+
+>Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
 
 
 ***
 
 * 26/04/2024: Carga de Historias de Usuarios faltantes y revisión de las issues anteriores. Concretamos proxima reunion para mañana.
-Estuvieron presentes: Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, , Cristina Coradini y Javier Carranza.
-María Elena Haydee Ponce AVISO Y JUSTIFICO SU FALTA.
-Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
+>Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, , Cristina >Coradini y Javier Carranza.
+
+>María Elena Haydee Ponce AVISO Y JUSTIFICO SU FALTA.
+
+>Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
+
+***
+
 
 
 
