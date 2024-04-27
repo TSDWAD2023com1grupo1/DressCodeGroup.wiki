@@ -22,4 +22,10 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 > María Elena Haydee Ponce aviso que no podia asistir por motivos laborales, Maria Victoria Cuevas Barea, Mateo otero y Cristina Coradini NO AVISARON Y NO ASISTIERON.
 
+***
+
+
+
+
+
 
