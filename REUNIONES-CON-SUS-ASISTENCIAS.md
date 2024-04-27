@@ -40,7 +40,7 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 ***
 ### 4) Reunión -> Daily
 * 26/04/2024: Carga de Historias de Usuarios faltantes y revisión de las issues anteriores. Concretamos proxima reunion para mañana.
->Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva, Maria Belen Colado, , Cristina >Coradini y Javier Carranza.
+>Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva, Maria Belen Colado, Cristina Coradini y Javier Carranza.
 
 >María Elena Haydee Ponce AVISO Y JUSTIFICO SU FALTA.
 
@@ -49,7 +49,7 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 ***
 ### 5) Reunión -> Daily
 * 27/04/2024: Vimos los últimos detalles del sprint 0, y enviamos el proyecto
->Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Maria Belen Colado, María Elena Haydee Ponce, Cristina >Coradini y Javier Carranza.
+>Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Maria Belen Colado, María Elena Haydee Ponce, Cristina Coradini y Javier Carranza.
 
 >Elizabeth Chialva  AVISO Y JUSTIFICO SU FALTA.
 
