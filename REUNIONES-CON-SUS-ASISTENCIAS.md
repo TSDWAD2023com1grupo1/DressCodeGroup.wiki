@@ -38,7 +38,7 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 
 ***
-### 3) Reunion -> Daily
+### 4) Reunion -> Daily
 * 26/04/2024: Carga de Historias de Usuarios faltantes y revisión de las issues anteriores. Concretamos proxima reunion para mañana.
 >Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, , Cristina >Coradini y Javier Carranza.
 
