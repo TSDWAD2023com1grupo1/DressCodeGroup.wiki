@@ -4,7 +4,7 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 
 ***
-### 1) Reunion -> Planning
+### 1) Reunión -> Planning
 *  21/04/2024: Reunión donde vimos que teníamos que hacer para el sprint 0, tenían que completar historias de usuario todos y vimos configuración del repositorio y cosas a cambiar del proyecto del año pasado.
 
 > Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva 
@@ -18,7 +18,7 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 ***
 
-### 2) Reunion -> Daily
+### 2) Reunión -> Daily
 *  24/04/2024: Vemos las historias de usuario, organizamos lo que falta.
 > Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti
 > Maria Belen Colado, Javier Carranza y Elizabeth Chialva
@@ -29,7 +29,7 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 ***
 
-### 3) Reunion -> Daily
+### 3) Reunión -> Daily
 *  25/04/2024: Organizamos las Historias de Usuarios y sus tareas. Asignamos historias y tareas a cada integrante del grupo.
 > Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, María Elena Haydee Ponce, Cristina Coradini y Javier Carranza.
 
@@ -38,19 +38,21 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 
 
 ***
-### 4) Reunion -> Daily
+### 4) Reunión -> Daily
 * 26/04/2024: Carga de Historias de Usuarios faltantes y revisión de las issues anteriores. Concretamos proxima reunion para mañana.
->Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva Maria Belen Colado, , Cristina >Coradini y Javier Carranza.
+>Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva, Maria Belen Colado, , Cristina >Coradini y Javier Carranza.
 
 >María Elena Haydee Ponce AVISO Y JUSTIFICO SU FALTA.
 
 >Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
 
 ***
+### 5) Reunión -> Daily
+* 27/04/2024: Vimos los últimos detalles del sprint 0, y enviamos el proyecto
+>Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Maria Belen Colado, María Elena Haydee Ponce, Cristina >Coradini y Javier Carranza.
 
+>Elizabeth Chialva  AVISO Y JUSTIFICO SU FALTA.
 
+>Maria Victoria Cuevas Barea y  Mateo otero NO ASISTIERON Y NO AVISARON.
 
-
-
-
-
+***
