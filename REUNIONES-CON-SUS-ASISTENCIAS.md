@@ -1,19 +1,19 @@
-Aquí se compartirán las reuniones, quienes asistieron, que hicimos y si avisaron, si faltaban
+**Aquí se compartirán las reuniones, quienes asistieron, que hicimos y si avisaron, si faltaban**
 
 En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos integrantes nuevos. Se unieron Elizabeth, Maria Elena, y Javier.
 
 
 *  21/04/2024: Reunión donde vimos que teníamos que hacer para el sprint 0, tenían que completar historias de usuario todos y vimos configuración del repositorio y cosas a cambiar del proyecto del año pasado.
 
-Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva 
-Maria Belen Colado, María Elena Haydee Ponce, Cristina Coradini y Javier Carranza. 
+> Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva 
+> Maria Belen Colado, María Elena Haydee Ponce, Cristina Coradini y Javier Carranza. 
 
-María Victoria Cuevas Barea avisó que no podía asistir por motivos laborales, Mateo Otero NO AVISO NADA Y NO ASISTIÓ.
+> María Victoria Cuevas Barea avisó que no podía asistir por motivos laborales, Mateo Otero NO AVISO NADA Y NO ASISTIÓ.
 
 *  24/04/2024: Vemos las historias de usuario, organizamos lo que falta.
-Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti
-Maria Belen Colado, Javier Carranza y Elizabeth Chialva
+> Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti
+> Maria Belen Colado, Javier Carranza y Elizabeth Chialva
 
-María Elena Haydee Ponce aviso que no podia asistir por motivos laborales, Maria Victoria Cuevas Barea, Mateo otero y Cristina Coradini NO AVISARON Y NO ASISTIERON.
+> María Elena Haydee Ponce aviso que no podia asistir por motivos laborales, Maria Victoria Cuevas Barea, Mateo otero y Cristina Coradini NO AVISARON Y NO ASISTIERON.
 
 
