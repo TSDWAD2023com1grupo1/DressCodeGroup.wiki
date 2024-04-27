@@ -25,6 +25,12 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 ***
 
 
+*  25/04/2024: Organizamos las Historias de Usuarios y sus tareas. Dividimos historias y tareas a cada integrante del grupo.
+> Estuvieron presentes: 
+
+
+***
+
 
 
 
