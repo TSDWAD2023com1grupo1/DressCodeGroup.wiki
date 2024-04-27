@@ -10,7 +10,10 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 > Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Elizabeth Chialva 
 > Maria Belen Colado, María Elena Haydee Ponce, Cristina Coradini y Javier Carranza. 
 
-> María Victoria Cuevas Barea avisó que no podía asistir por motivos laborales, Mateo Otero NO AVISO NADA Y NO ASISTIÓ.
+
+> María Victoria Cuevas Barea avisó que no podía asistir por motivos laborales
+
+>Mateo Otero NO AVISO NADA Y NO ASISTIÓ.
 
 
 ***
