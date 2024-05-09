@@ -67,4 +67,5 @@ _Aclaración importante:_
 ### 7) Reunión -> Daily
 *  08/05/2024: Resolvimos problemas del grupo con el manejo de GIT y dudas sobre Angular. Avanzamos en la division de componentes de la pagina. 
 >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti y Cristina Coradini.
+
 >Elizabeth Chialva aviso que no podia estar presente.
