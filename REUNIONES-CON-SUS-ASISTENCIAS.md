@@ -59,11 +59,11 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 _Aclaración importante:_
 * Asistencia integrante: Maria Victoria Cuevas Barea.
    *  Justificó desde un principio, que a las reuniones del Sprint 0, por inconvenientes laborales y de viaje no podía participar.
-
+***
 ### 6) Reunión -> Planning
 *  06/05/2024: Reunión donde vimos que que requisitos se piden para el Sprint 1. Nos dividimos los distintos componentes a desarrollar entre los integrantres del grupo. 
 >Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Maria Belen Colado, María Elena Haydee Ponce, Elizabeth Chialva y Javier Carranza.
-
+***
 ### 7) Reunión -> Daily
 *  08/05/2024: Resolvimos problemas del grupo con el manejo de GIT y dudas sobre Angular. Avanzamos en la division de componentes de la pagina. 
 >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti y Cristina Coradini.
