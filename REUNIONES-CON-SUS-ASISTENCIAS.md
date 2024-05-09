@@ -63,3 +63,8 @@ _Aclaración importante:_
 ### 6) Reunión -> Planning
 *  06/05/2024: Reunión donde vimos que que requisitos se piden para el Sprint 1. Nos dividimos los distintos componentes a desarrollar entre los integrantres del grupo. 
 >Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Maria Belen Colado, María Elena Haydee Ponce, Elizabeth Chialva y Javier Carranza.
+
+### 7) Reunión -> Daily
+*  08/05/2024: Resolvimos problemas del grupo con el manejo de GIT y dudas sobre Angular. Avanzamos en la division de componentes de la pagina. 
+>Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti y Cristina Coradini.
+>Elizabeth Chialva aviso que no podia estar presente.
