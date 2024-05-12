@@ -58,22 +58,24 @@ En el equipo del año pasado abandonaron algunos compañeros, por ende, buscamos
 ***
 _Aclaración importante:_
 * Asistencia integrante: Maria Victoria Cuevas Barea.
-   *  Justificó desde un principio, que a las reuniones del Sprint 0, por inconvenientes laborales y de viaje no podía participar.
+   *  Justificó desde un principio, que a las reuniones del Sprint 0, por inconvenientes laborales y de viaje, no podía participar.
 ***
 ### 6) Reunión -> Planning
-*  06/05/2024: Reunión donde vimos que que requisitos se piden para el Sprint 1. Nos dividimos los distintos componentes a desarrollar entre los integrantres del grupo. 
+*  06/05/2024: Reunión donde vimos que qué requisitos se piden para el Sprint 1. Nos dividimos los distintos componentes a desarrollar entre los integrantes del grupo. 
 >Estuvieron presentes: Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Maria Belen Colado, María Elena Haydee Ponce, Elizabeth Chialva y Javier Carranza.
 ***
 ### 7) Reunión -> Daily
-*  08/05/2024: Resolvimos problemas del grupo con el manejo de GIT y dudas sobre Angular. Avanzamos en la division de componentes de la pagina. 
+*  08/05/2024: Resolvimos problemas del grupo con el manejo de GIT y dudas sobre Angular. Avanzamos en la división de componentes de la página. 
 >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti y Cristina Coradini.
 
 >Elizabeth Chialva aviso que no podia estar presente.
 
 
 ### 8) Reunión -> Daily
-*  11/05/2024: Subimos los componentes creados por cada uno a la rama Develop2024 resoliviendo los conflictos generado que se iban generando al unir las ramas con la develop2024 en sus continuas actualizaciones.    
-       >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Elizabeth Chialva.
+*  11/05/2024: Subimos los componentes creados por cada uno a la rama Develop2024 resolviendo los conflictos generados al unir las ramas con la develop2024 en sus continuas actualizaciones.    
+>Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Elizabeth Chialva.
 
 _Aclaración importante:_
-       Se decidio la continuacion del proyecto sin los integrantes Maria Victoria Cuevas y Mateo Otero, por su falta de participación en las actividades, reuniones y comunicaciones(whatsapp) correspondientes al proyecto.
+Se decidió la continuación del proyecto sin los integrantes Maria Victoria Cuevas y Mateo Otero, por su falta de participación en las actividades, reuniones y comunicaciones(whatsapp) correspondientes al proyecto.
+
+La integrante Maria Elena Ponce no pudo seguir la carrera debido a problemas administrativos con el instituto.
