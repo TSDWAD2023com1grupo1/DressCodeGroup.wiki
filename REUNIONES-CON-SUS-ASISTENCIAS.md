@@ -76,6 +76,7 @@ _Aclaración importante:_
 >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Elizabeth Chialva.
 
 _Aclaración importante:_
-Se decidió la continuación del proyecto sin los integrantes Maria Victoria Cuevas y Mateo Otero, por su falta de participación en las actividades, reuniones y comunicaciones(whatsapp) correspondientes al proyecto.
 
-La integrante Maria Elena Ponce no pudo seguir la carrera debido a problemas administrativos con el instituto.
+*Se decidió la continuación del proyecto sin los integrantes Maria Victoria Cuevas y Mateo Otero, por su falta de participación en las actividades, reuniones y comunicaciones(whatsapp) correspondientes al proyecto.
+
+La integrante Maria Elena Ponce no pudo seguir la carrera debido a problemas administrativos con el instituto.*
