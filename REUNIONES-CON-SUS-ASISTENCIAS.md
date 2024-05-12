@@ -69,3 +69,11 @@ _Aclaración importante:_
 >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti y Cristina Coradini.
 
 >Elizabeth Chialva aviso que no podia estar presente.
+
+
+### 8) Reunión -> Daily
+*  11/05/2024: Subimos los componentes creados por cada uno a la rama Develop2024 resoliviendo los conflictos generado que se iban generando al unir las ramas con la develop2024 en sus continuas actualizaciones.    
+       >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Elizabeth Chialva.
+
+_Aclaración importante:_
+       Se decidio la continuacion del proyecto sin los integrantes Maria Victoria Cuevas y Mateo Otero, por su falta de participación en las actividades, reuniones y comunicaciones(whatsapp) correspondientes al proyecto.
