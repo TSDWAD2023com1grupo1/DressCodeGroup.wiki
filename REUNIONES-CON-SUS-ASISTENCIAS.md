@@ -82,3 +82,9 @@ Se decidió la continuación del proyecto sin los integrantes Maria Victoria Cue
 
 La integrante Maria Elena Ponce no pudo seguir la carrera debido a problemas administrativos con el instituto.
 ***
+### 9) Reunión -> Daily
+*  12/05/2024: Se vieron detalles de componentes de Angular. Se reviso el contenido de Backend y se ultimaron detalles para subirlo al repositorio.      
+>Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini 
+
+>La integrante Elizabeth Chialva no pudo asistir por problemas tecnicos de conexion a internet.
+***
