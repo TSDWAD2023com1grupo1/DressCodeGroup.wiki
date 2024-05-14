@@ -88,3 +88,8 @@ La integrante Maria Elena Ponce no pudo seguir la carrera debido a problemas adm
 
 >La integrante Elizabeth Chialva no pudo asistir por problemas tecnicos de conexion a internet.
 ***
+### 10) Reunión -> Daily
+*  13/05/2024: Se subieron los contenidos de Backend(graficos, db, django). Se terminaron de subir ultimos contenidos de Angular. Se realizo el MERGE de la rama develop2024 a la rama MAIN.      
+>Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini y Elizabeth Chialva.
+
+***
