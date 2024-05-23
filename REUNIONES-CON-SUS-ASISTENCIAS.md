@@ -93,3 +93,14 @@ La integrante Maria Elena Ponce no pudo seguir la carrera debido a problemas adm
 >Estuvieron presentes: Maria Belen Colado, Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini y Elizabeth Chialva.
 
 ***
+***
+### 10) Reunión -> Retrospective Sprint 1
+*  22/05/2024:  Nos reunimos para reflexionar sobre el sprint anterior y buscar oportunidades de mejora. Discutimos los puntos positivos y negativos. acompañamos con un plan de acción las ideas a mejorar para el próximo Sprint. Utilizamos la plantilla de la página web IdeaBoardz, para una mejor visualización de las eficiencias, deficiencias y planes de acción.
+Link: [Retrospective Sprint 1](https://ideaboardz.com/for/Retrospective%20Sprint%201/5288824)
+ 
+>Estuvieron presentes:Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini y Elizabeth Chialva.
+        
+>Maria Belen Colado AVISO Y JUSTIFICO SU FALTA.
+
+***
+
