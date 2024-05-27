@@ -105,7 +105,7 @@ Link: [Retrospective Sprint 1](https://ideaboardz.com/for/Retrospective%20Sprint
 ***
 
 ### 12) Reunión -> Scrum Planning:
-*  23/05/2024: Una vez leido el material de estudios días anteriores,concretamos la reunion de Hoy para repartimos las primeras tareas relacionadas al sprint 2.También, buscamos las formas de poner en práctica las mejoras debatidas en el Retrospective del sprint 1. Quedamos en reunirnos y compartir los avances el día 28/05/2024.
+*  26/05/2024: Una vez leido el material de estudios días anteriores,concretamos la reunion de Hoy para repartimos las primeras tareas relacionadas al sprint 2.También, buscamos las formas de poner en práctica las mejoras debatidas en el Retrospective del sprint 1. Quedamos en reunirnos y compartir los avances el día 28/05/2024.
 
 >Estuvieron presentes:Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Maria Belen Colado y Elizabeth Chialva.
         
