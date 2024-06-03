@@ -120,7 +120,7 @@ Link: [Retrospective Sprint 1](https://ideaboardz.com/for/Retrospective%20Sprint
 
 ***
 ### 14) Reunión -> Daily:
-*  02/06/2024: Terminamos de conectar componentes de Angular al backend por medio de la API Rest. 
+*  02/06/2024: Terminamos de conectar componentes de Angular al backend por medio de la API Rest. Logramos buenos avances en la conexión del Registro y los Productos con el backend.
 
 >Estuvieron presentes: Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti y Cristina Coradini.
         
