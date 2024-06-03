@@ -113,11 +113,17 @@ Link: [Retrospective Sprint 1](https://ideaboardz.com/for/Retrospective%20Sprint
 ***
 
 ### 13) Reunión -> Daily:
-*  28/05/2024: Mostramos los avances por separado e intentamos la coneccion de parte front con la API. No Hubo respuesta postiva, por que analizamos los errores de los dos lados y buscamos soluciones posibles. Se decidio continuar de manera asicronica para estos días. Concretamos Próxima reunion para el Dia Jueves 30  
+*  28/05/2024: Mostramos los avances por separado e intentamos la conexión de parte front con la API. No Hubo respuesta positiva, por que analizamos los errores de los dos lados y buscamos soluciones posibles. Se decidió continuar de manera asincrónica para estos días. Concretamos Próxima reunión para el Dia Jueves 30  
 
->Estuvieron presentes:Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Maria Belen Colado y Elizabeth Chialva.
+>Estuvieron presentes: Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Maria Belen Colado y Elizabeth Chialva.
         
 
 ***
+### 14) Reunión -> Daily:
+*  02/06/2024: Terminamos de conectar componentes de Angular al backend por medio de la API Rest. 
 
+>Estuvieron presentes: Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti y Cristina Coradini.
+        
+
+***
 
