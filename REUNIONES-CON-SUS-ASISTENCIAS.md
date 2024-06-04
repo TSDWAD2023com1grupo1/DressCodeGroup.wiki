@@ -118,7 +118,10 @@ Link: [Retrospective Sprint 1](https://ideaboardz.com/for/Retrospective%20Sprint
 >Estuvieron presentes: Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Maria Belen Colado y Elizabeth Chialva.
         
 
+  
+
 ***
+
 ### 14) Reunión -> Daily:
 *  02/06/2024: Terminamos de conectar componentes de Angular al backend por medio de la API Rest. Logramos buenos avances en la conexión del Registro y los Productos con el backend.
 
@@ -127,3 +130,8 @@ Link: [Retrospective Sprint 1](https://ideaboardz.com/for/Retrospective%20Sprint
 
 ***
 
+### 15) Reunión -> Daily:
+*  03/06/2024: Se terminaron de subir los últimos cambios en componentes. Se realizo el archivo README para main y back. Se realizo el MERGE de la rama develop2024 a la rama MAIN. Se hizo el Realease de la primera versión.  
+
+>Estuvieron presentes: Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Maria Belen Colado y Elizabeth Chialva.
+      
