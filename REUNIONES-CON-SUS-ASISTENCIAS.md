@@ -135,3 +135,13 @@ Link: [Retrospective Sprint 1](https://ideaboardz.com/for/Retrospective%20Sprint
 
 >Estuvieron presentes: Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Maria Belen Colado y Elizabeth Chialva.
       
+***
+
+### 16) Reunión -> Restrospective:
+*  09/06/2024: Nos reunimos para reflexionar sobre el sprint anterior y buscar oportunidades de mejora. Discutimos los puntos positivos y negativos. acompañamos con un plan de acción las ideas a mejorar para el próximo Sprint.
+En la reuinion, nos enfocamos: En cambios y mejoras en el Login, y su conexion con el Back. Reorganizacion en las carpetas.
+                               
+ Utilizamos la plantilla de la página web IdeaBoardz, para una mejor visualización de las eficiencias, deficiencias y planes de acción.
+Link: [Retrospective Sprint 2](https://ideaboardz.com/for/Retrospective%20Sprint2/5302637)
+ 
+>Estuvieron presentes: Javier Carranza, Santiago Nicolas Bertorello, Noah Nicanor Peralta Cassutti, Cristina Coradini, Maria Belen Colado y Elizabeth Chialva.
